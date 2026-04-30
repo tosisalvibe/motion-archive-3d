@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>motion : archive — gallery</title>
+    <link rel="stylesheet" href="gallery.css?v=8">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="date" id="date"></div>
+            <div class="time" id="time"></div>
+        </div>
+        <a href="index.html" class="logo">motion : archive</a>
+        <nav class="nav-links">
+            <a href="index.html">3D</a>
+            <a href="gallery.html" class="active">Gallery</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1 class="hero-title">Selected works</h1>
+        <p class="hero-sub">Letterform motion studies — a typography series in progress.</p>
+    </section>
+
+    <main class="work-section">
+        <section class="work-grid" id="grid">
+            <!-- 카드들은 JS로 렌더링 -->
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="foot-row">
+            <span>© 2025 motion archive</span>
+            <span>Berlin / Seoul</span>
+        </div>
+    </footer>
+
+    <script src="gallery.js?v=8" type="module"></script>
+</body>
+</html>

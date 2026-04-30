@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>motion : archive</title>
+    <link rel="stylesheet" href="style.css?v=6">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="date" id="date"></div>
+            <div class="time" id="time"></div>
+        </div>
+        <a href="#" class="logo" id="homeLink">motion : archive</a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">3D</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-label">all <sup id="total"></sup></div>
+        <div class="sidebar-divider"></div>
+        <button class="sidebar-item active" data-f="all">filter</button>
+        <button class="sidebar-item" data-f="abstract">abstract</button>
+        <button class="sidebar-item" data-f="typography">typography</button>
+        <button class="sidebar-item" data-f="3d">3d</button>
+        <button class="sidebar-item" data-f="ui">ui motion</button>
+        <button class="sidebar-item" data-f="loop">loop</button>
+        <button class="sidebar-item" data-f="transition">transition</button>
+        <button class="sidebar-item" data-f="particle">particle</button>
+        <button class="sidebar-item" data-f="liquid">liquid</button>
+    </nav>
+
+    <canvas id="canvas"></canvas>
+
+    <!-- Detail -->
+    <section class="detail" id="detail">
+        <div class="detail-hero" id="detailHero">
+            <video id="detailVideo" muted loop playsinline></video>
+        </div>
+        <div class="detail-body">
+            <div class="detail-meta"><span id="dCat"></span><span id="dYear"></span></div>
+            <h1 class="detail-title" id="dTitle"></h1>
+            <p class="detail-desc" id="dDesc"></p>
+            <div class="detail-actions">
+                <a class="btn-dl" id="dDownload" href="#" download>↓ Download</a>
+                <button class="btn-back" id="dBack">← Back</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="bottom-icons">
+        <button class="ico" title="Info">?</button>
+    </div>
+
+    <!-- Three.js (ES module) -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+    <script type="module" src="script-3d.js?v=4"></script>
+</body>
+</html>
